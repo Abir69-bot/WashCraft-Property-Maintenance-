@@ -129,6 +129,8 @@ export const confirmedServices = [
   'soft-washing',
   'window-cleaning',
   'gutter-cleaning',
+  // Added at the owner's request (2026-12-10).
+  'gutter-guards',
   'roof-cleaning',
   'driveway-sealing',
   'patio-balcony-cleaning',

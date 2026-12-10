@@ -833,6 +833,105 @@ export const exteriorServices: ServiceSeed[] = [
     questions: [homeSize, stories, ask.yesNo('guards', 'Do you have gutter guards?')],
   },
   {
+    slug: 'gutter-guards',
+    title: 'Gutter Guards',
+    category: 'exterior-cleaning',
+    icon: 'shield',
+    quoteMode: 'custom',
+    seasons: ['spring', 'summer', 'fall'],
+    headline: 'Gutter guards that keep leaves out',
+    promise: 'Gutter guard installation for homes in {region}.',
+    summary:
+      'Gutter guards fitted over your gutters to keep out leaves, pine needles and debris, so rain can still drain and the gutters stay clear for longer.',
+    outcomeLabel: 'Get a gutter guard estimate',
+    bullets: ['Keeps leaves and needles out', 'Gutters cleaned first', 'Fitted to your gutters'],
+    heroImageLabel: 'Perforated metal gutter guard fitted over a white gutter below the shingles',
+    problem:
+      'Open gutters catch everything that falls from the roof and nearby trees. Leaves, needles and seeds pile up, block the downspouts and send water over the edge. Guards cover the top of the gutter, so water gets in but most debris stays out.',
+    benefits: [
+      {
+        title: 'Less clogging',
+        body: 'Leaves and needles sit on top of the guard and dry out or blow away.',
+      },
+      {
+        title: 'Fewer ladder trips',
+        body: 'Gutters with guards need cleaning less often than open ones.',
+      },
+      {
+        title: 'Water still drains',
+        body: 'Rain runs through the mesh or holes and on to the downspouts.',
+      },
+    ],
+    included: [
+      'Gutters cleaned out and downspouts checked before the guards go on',
+      'Guards cut and fitted to the gutters listed in your estimate',
+      'Guards secured so they sit flat along the gutter',
+      'Off-cuts and debris cleaned up',
+    ],
+    suitableFor: [
+      'Homes under or near trees, especially pines',
+      'Gutters that block up more than once a year',
+      'Homeowners who would rather not climb a ladder',
+    ],
+    exclusions: [
+      'Gutter repairs and replacement are not included.',
+      'The guard type depends on your gutter size and shape. We confirm it in your estimate.',
+      'Which gutters we can reach depends on height and roof access. This is confirmed in your estimate.',
+    ],
+    preparation: [
+      'Move vehicles, furniture and planters away from the walls under the gutters.',
+      'Unlock gates and keep pets inside.',
+      'Tell us about any known leaks or loose sections.',
+    ],
+    method:
+      'We clean the gutters first, so nothing is trapped under the guards. Then we measure each run, cut the guards to fit and fasten them along the gutter. We finish by checking that water runs through to the downspouts.',
+    safety:
+      'We only work where we can do so safely. If part of a roofline needs equipment or access that isn’t in your estimate, we’ll tell you rather than take the risk.',
+    process: [
+      {
+        title: 'Send a request',
+        body: 'Use the quote form or call. Photos of your gutters help.',
+      },
+      {
+        title: 'We review it',
+        body: 'We look at your gutters and may ask for more photos or a quick visit.',
+      },
+      {
+        title: 'Written estimate',
+        body: 'You get the guard type, scope, exclusions and price in writing.',
+      },
+      {
+        title: 'Approve and schedule',
+        body: 'Once you approve the estimate, we confirm a date that suits you.',
+      },
+    ],
+    priceFactors: [
+      'Length of gutters',
+      'Number of stories',
+      'Type of guard',
+      'Condition of the gutters',
+    ],
+    faqs: [
+      {
+        question: 'Do gutter guards mean I never clean my gutters again?',
+        answer:
+          'No. Guards cut down on clogs, but small debris and roof grit can still build up. Most gutters with guards still need a check now and then.',
+      },
+      {
+        question: 'What kind of guard do you use?',
+        answer:
+          'It depends on your gutters and the trees nearby. Fine mesh works well for pine needles, and perforated metal suits leaves. We recommend one in your estimate.',
+      },
+      {
+        question: 'Will guards work with my existing gutters?',
+        answer:
+          'Most standard gutters can take guards. If yours are loose or damaged, we’ll tell you before we start.',
+      },
+    ],
+    related: ['gutter-cleaning', 'roof-cleaning', 'gutter-brightening'],
+    questions: [homeSize, stories],
+  },
+  {
     slug: 'gutter-brightening',
     title: 'Gutter Brightening',
     category: 'exterior-cleaning',
