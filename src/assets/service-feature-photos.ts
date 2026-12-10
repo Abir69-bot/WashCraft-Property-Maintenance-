@@ -1,5 +1,6 @@
 import gutterCleaning from '../../public/images/seasons/fall.jpg'
 import commercialCleaning from '../../public/images/services/commercial-cleaning.jpg'
+import gutterGuards from '../../public/images/services/gutter-guards.jpg'
 import postConstructionCleaning from '../../public/images/services/post-construction-cleaning.jpg'
 import windowCleaning from '../../public/images/services/window-cleaning.jpg'
 
@@ -30,5 +31,10 @@ export const serviceFeaturePhotos: Record<string, Photo> = {
   'window-cleaning': {
     src: windowCleaning,
     alt: 'A WashCraft worker cleaning the upper windows of a stone house with a water-fed pole, beside a WashCraft van',
+  },
+  // Supplied by the owner (2026-12-10).
+  'gutter-guards': {
+    src: gutterGuards,
+    alt: 'Fine mesh gutter guard fitted along the edge of a shingle roof above a brick wall',
   },
 }

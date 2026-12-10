@@ -34,6 +34,9 @@ export const mediaFiles = {
   // Supplied by the owner 2026-11-01 for the Snow Removal page; shown whole, never cropped.
   'snow-removal-before-after':
     'Side-by-side view of a snow-covered driveway before snow removal and the same driveway cleared after',
+  // Supplied by the owner 2026-12-10 for the Gutter Guards page.
+  'gutter-guard-perforated':
+    'Perforated metal gutter guard fitted over a white gutter below the shingles',
 } as const satisfies Record<string, string>
 
 export type MediaKey = keyof typeof mediaFiles
@@ -114,6 +117,7 @@ export const serviceHeroImages: Record<string, MediaKey> = {
   'house-washing': 'siding-after',
   'patio-balcony-cleaning': 'pavers-after',
   'gutter-cleaning': 'gutter-after',
+  'gutter-guards': 'gutter-guard-perforated',
   'roof-cleaning': 'roof-after',
   // 'window-cleaning-pole' shows high windows; not used as a hero until heights are confirmed.
   'exterior-surface-cleaning': 'railing-after',

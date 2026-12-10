@@ -9,6 +9,8 @@ import type { Photo } from '@/lib/photos'
  */
 export const serviceTileSwaps: Record<string, string> = {
   'post-construction-cleaning': 'gutter-cleaning',
+  // Owner, 2026-12-10.
+  'pressure-washing': 'gutter-guards',
 }
 
 /**
